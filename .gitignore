@@ -1,0 +1,25 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+obj/
+bin/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.log
+*.tlog
+*.lastbuildstate
+*.vspscc
+*.vssscc
+*.dbmdl
+*.pdb
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+*.ncb
+*.sdf
+*.opensdf
